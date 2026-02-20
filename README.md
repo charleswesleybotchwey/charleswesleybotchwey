@@ -1,10 +1,32 @@
-- 👋 Hi, I’m @charleswesleybotchwey
-- 👀 I’m interested in memes
-- 🌱 I’m currently learning python language
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me charleswesleybotchwey@gmail.com or whatsapp me on +233240342909
+# Remedial Progress Monitor (Flutter)
 
-<!---
-charleswesleybotchwey/charleswesleybotchwey is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+A Flutter app to monitor the progress of students undertaking remedial classes for **BECE** and **WASSCE**. The app supports both **teachers** and **parents/guardians**, so each group can track student outcomes effectively.
+
+## Features
+
+- Teacher/Parent view switch
+- Dashboard with key metrics (student count, attendance, priority learners)
+- Student-level breakdown for subject progress and assessments
+- Attendance and exam pathway tracking (BECE/WASSCE)
+- Reporting section with ranked performance table and report export placeholder
+
+## Project structure
+
+- `lib/main.dart` – app UI, data model, and screens
+- `test/widget_test.dart` – basic widget rendering test
+
+## Run locally
+
+1. Install Flutter SDK
+2. Fetch dependencies:
+   ```bash
+   flutter pub get
+   ```
+3. Run the app:
+   ```bash
+   flutter run
+   ```
+4. Run tests:
+   ```bash
+   flutter test
+   ```
